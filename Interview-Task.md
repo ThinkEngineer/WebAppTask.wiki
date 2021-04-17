@@ -1,5 +1,7 @@
 # Welcome to the Think Engineer Interview Task.
 
+## What already exists?
+
 We have created this basic App using feathersJS for the API, and Vuetify for the front end. The backend is very simple and is a default Feathers application with local authentication strategy, which uses the users service. A user can have an email address and a password. When the user logs in they are issues a JWT. For data storage Nedb is used, which creates a local file which acts as a database.
 
 From within the /server folder you can run the Feathers application with `npm run dev`. This will run it with nodemon so your changes take immediate effect.
@@ -29,6 +31,21 @@ The dashboard is only accessible if you are logged in with valid credentials. Th
 You can run the frontend from within the client folder, using `npm run serve`.
 
 It is then accessible at http://localhost:8080
+
+## Your Tasks
+
+There are a number of tasks that I want you to complete during the interview, however you are welcome to try and do them beforehand for practise, but I will still want you to do them live during the interview.
+
+### Task 1 - Sensors Service
+
+Use the Feathers CLI to generate a new service called 'sensors'. This should require authentication to be used.
+
+To create a device, the following information is required:
+* Name - name should be unique
+* Location - this should store latitude and longitude
+* status - This can be set to one of two values; 'active' or 'inactive'
+
+When created, the user creating the sensor should be set as teh owner of the device using the Feathers hook, `[associateCurrentUser](https://teddy-error.gitbooks.io/feathersjs/content/api/authentication/hooks.html#associatecurrentuser)`.
 
 
 
