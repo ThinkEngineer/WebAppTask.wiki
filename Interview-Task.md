@@ -14,6 +14,6 @@ Two endpoints are available, /users and /authentication.
 
 The Vuetify application uses FeathersVuex to integrate with the backend. There are 3 views currently; login, register and dashboard.
 
-![Login page](https://drive.google.com/file/d/1n_SAQv0Z624ptVhRIsiRE9GQTnG0tyvI)
+![Login page](https://drive.google.com/uc?id=1n_SAQv0Z624ptVhRIsiRE9GQTnG0tyvI)
 
 
