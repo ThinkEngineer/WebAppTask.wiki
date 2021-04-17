@@ -45,7 +45,7 @@ To create a device, the following information is required:
 * Location - this should store latitude and longitude
 * status - This can be set to one of two values; 'active' or 'inactive'
 
-When created, the user creating the sensor should be set as teh owner of the device using the Feathers hook, `[associateCurrentUser](https://teddy-error.gitbooks.io/feathersjs/content/api/authentication/hooks.html#associatecurrentuser)`.
+When created, the user creating the sensor should be set as teh owner of the device using the Feathers hook, [associateCurrentUser](https://teddy-error.gitbooks.io/feathersjs/content/api/authentication/hooks.html#associatecurrentuser).
 
 
 
