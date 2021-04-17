@@ -16,4 +16,11 @@ The Vuetify application uses FeathersVuex to integrate with the backend. There a
 
 ![Login page](https://drive.google.com/uc?id=1n_SAQv0Z624ptVhRIsiRE9GQTnG0tyvI)
 
+![Register page](https://drive.google.com/uc?id=1FAesWqhR71JYAdm_8JOV2Vgpn1HvVeSS)
+
+![Dashboard](https://drive.google.com/uc?id=15AEXpa2ivcqRSeSrTwOBiaWy2To2gAn3)
+
+
+
+
 
