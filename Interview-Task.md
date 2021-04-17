@@ -47,6 +47,8 @@ To create a device, the following information is required:
 
 When created, the user creating the sensor should be set as teh owner of the device using the Feathers hook, [associateCurrentUser](https://teddy-error.gitbooks.io/feathersjs/content/api/authentication/hooks.html#associatecurrentuser).
 
+Write unit tests to prove ensure that when the following 
+
 
 
 
