@@ -74,7 +74,12 @@ Each Sensor that is created by the currently logged in user should be displayed 
 The Sensors shown on the Dashboard should be a realtime representation of the sensors in the database. If you open two tabs and go to the dashboard on both pages, then when you create a new Sensor on one tab, it should be displayed on both.
 [Reactive Store](https://vuex.feathersjs.com/common-patterns.html#actions-return-reactive-store-records)
 
+Below are some wireframes that may be helpful.
 
+![Register page](https://drive.google.com/uc?id=1Kj9TbomlzA3Q9zf3VUrtBhBBroa39viC)
+Create New Sensor
 
+![Register page](https://drive.google.com/uc?id=1kaF0zreQxJpJjO87BdP6uJxaez5wVrm2)
+Dashboard displaying sensors
 
 
