@@ -47,7 +47,25 @@ To create a device, the following information is required:
 
 When created, the user creating the sensor should be set as teh owner of the device using the Feathers hook, [associateCurrentUser](https://teddy-error.gitbooks.io/feathersjs/content/api/authentication/hooks.html#associatecurrentuser).
 
-Write unit tests to prove ensure that when the following 
+Write unit tests to prove ensure that when the following:
+
+1. When {name: 'testSensor', Location: '[51.4543, 0.9781]', status: 'inactive'} is posted, a sensor is successfully created and is returned as {name: 'testSensor', Location: '[51.4543, 0.9781]', status: 'inactive', ownerId: 'aUserId'}
+
+2. When {} is posted, no record is created and a helpful message is provided, e.g. 'Name, Location and Status are required fields'.
+
+### Task 2 - Create Sensor from the Dashboard
+
+Within the client project, create a new component that is a nicely presented form (similar looking to the registration form). The form should allow the user the enter the Sensor Name with a text field, select the Status with a [v-switch](https://vuetifyjs.com/en/components/switches/), and Location, ideally with a map based location selector, but if not then text boxes will do.
+
+Validate the form with :rules to ensure that the Sensor Name is not empty. If the form is not valid.
+
+There should be a create button that is disabled if the form is not valid, and is enabled when the form becomes valid. Pressing enter within any text field or clicking the 'Create Sensor' button should call a 'createSensor' method, which uses a Sensor model in the Store to create the sensor on the backend.
+
+This new component should then be added to the Dashboard. By default it should not be shown, but using a [Floating Action Button}(https://vuetifyjs.com/en/components/floating-action-buttons/) that is in the bottom right hand corner of the Dashboard, it should be displayed.
+
+After trying to create a Sensor, an [Alert](https://vuetifyjs.com/en/components/alerts/) should be displayed informing the user if the action succeeded or failed.
+
+### Task 3 - 
 
 
 
