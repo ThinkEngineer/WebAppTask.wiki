@@ -76,10 +76,10 @@ The Sensors shown on the Dashboard should be a realtime representation of the se
 
 Below are some wireframes that may be helpful.
 
-###Create New Sensor
+### Create New Sensor
 ![create sensor](https://drive.google.com/uc?id=1Kj9TbomlzA3Q9zf3VUrtBhBBroa39viC)
 
-###Dashboard displaying sensors
+### Dashboard displaying sensors
 ![dashboard with sensors](https://drive.google.com/uc?id=1kaF0zreQxJpJjO87BdP6uJxaez5wVrm2)
 
 
