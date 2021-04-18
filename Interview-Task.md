@@ -61,11 +61,18 @@ Validate the form with :rules to ensure that the Sensor Name is not empty. If th
 
 There should be a create button that is disabled if the form is not valid, and is enabled when the form becomes valid. Pressing enter within any text field or clicking the 'Create Sensor' button should call a 'createSensor' method, which uses a Sensor model in the Store to create the sensor on the backend.
 
-This new component should then be added to the Dashboard. By default it should not be shown, but using a [Floating Action Button}(https://vuetifyjs.com/en/components/floating-action-buttons/) that is in the bottom right hand corner of the Dashboard, it should be displayed.
+This new component should then be added to the Dashboard. By default it should not be shown, but using a [Floating Action Button](https://vuetifyjs.com/en/components/floating-action-buttons/) that is in the bottom right hand corner of the Dashboard, it should be displayed.
 
 After trying to create a Sensor, an [Alert](https://vuetifyjs.com/en/components/alerts/) should be displayed informing the user if the action succeeded or failed.
 
-### Task 3 - 
+### Task 3 - Show the users sensors
+
+Finally, the Dashboard should be used to show the users sensors. Each Sensor should be a nicely formatted [card](https://vuetifyjs.com/en/components/cards/) that shows the sensor name, the status using a [v-switch](https://vuetifyjs.com/en/components/switches/) and the location, ideally on a map, but a label will be OK.
+
+Each Sensor that is created by the currently logged in user should be displayed in its own card, and there should be at most 4 cards per row. Formatting of the cards on the Dashboard should be done using the [Grid System](https://vuetifyjs.com/en/components/grids/)
+
+The Sensors shown on the Dashboard should be a realtime representation of the sensors in the database. If you open two tabs and go to the dashboard on both pages, then when you create a new Sensor on one tab, it should be displayed on both.
+[Reactive Store](https://vuex.feathersjs.com/common-patterns.html#actions-return-reactive-store-records)
 
 
 
