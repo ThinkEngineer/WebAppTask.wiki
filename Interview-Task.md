@@ -40,7 +40,11 @@ There are a number of tasks that I want you to complete during the interview, ho
 
 Use the Feathers CLI to generate a new service called 'sensors'. This should require authentication to be used.
 
-To create a device, the following information is required:
+These resources will be useful to install feathers CLI, and generate the 'Sensors' service on the command line.
+[Install Feathers CLI](https://docs.feathersjs.com/guides/basics/generator.html)
+[Generate Service](https://docs.feathersjs.com/guides/basics/services.html#generating-a-service)
+
+To create a sensor, the following information is required:
 * Name - name should be unique
 * Location - this should store latitude and longitude
 * status - This can be set to one of two values; 'active' or 'inactive'
